@@ -1,0 +1,46 @@
+body{
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    color: aqua;
+    background-color: #011d35;
+}
+h1{
+    font-family:  Helvetica Neue, sans-serif;
+    font-size: 32px;
+    color: #ca5e78;
+    background-color: #0f1309;
+    margin-bottom: 20px;
+}
+h2{
+    font-family: Helvetica Neue, sans-serif;
+    font-size: 24px;
+    color: #008f11;
+    background-color: #010101;
+}
+h3{
+    font-family: Helvetica Neue, sans-serif;
+    font-size: 12px;
+    color: #bd2532;
+    background-color: #4569a5;
+}
+.cabecera{
+    background-color: #4569a5;
+    color: #011d35;
+    padding: 20px;
+}
+.contenedor principal{
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+.pie{
+    background-color:   #010101;
+    color: #008f11;
+    text-align: center;
+    padding: 20px;
+}
+.presentacion{
+    background-color: #bd2532;
+    color: aliceblue;
+    padding: 15px;
+}
